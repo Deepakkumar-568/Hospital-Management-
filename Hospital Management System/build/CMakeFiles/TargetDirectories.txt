@@ -1,0 +1,5 @@
+/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement.dir
+/Users/deepakkumar/Hospital Management System/build/CMakeFiles/edit_cache.dir
+/Users/deepakkumar/Hospital Management System/build/CMakeFiles/rebuild_cache.dir
+/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen_timestamp_deps.dir
+/Users/deepakkumar/Hospital Management System/build/CMakeFiles/HospitalManagement_autogen.dir
